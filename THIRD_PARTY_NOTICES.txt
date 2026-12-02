@@ -1,0 +1,11 @@
+The EDOS runtime is adapted from the working tree of copilot-vscode-plugin
+at b0a48040d4a4a3efb0c8cccaf15923d4a2c39878, including the local savings
+changes. The original EDOS license is included. Deployment origin and
+attestation code and the Ed25519 verifier originate with ork-meter commit
+3cdbefcbe58f9e019ef6f88c9685b6f999d2713b. The Kiro adapter binds the
+verified policy to the kiro client. Trust roots and signing keys are unchanged.
+
+The bundled o200k_base vocabulary is distributed under the tiktoken MIT
+license in ork_kiro/savings/data/LICENSE-tiktoken.txt. Python keyring and
+its platform dependencies ship their licenses in their own distributions.
+rust-mcp-server and bacon-mcp are installed separately.
